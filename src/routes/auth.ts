@@ -6,6 +6,7 @@ import jwt from "jsonwebtoken"
 
 var router = Router()
 
+// jwt secret - bunu env'ye tasimam lazim aslinda
 const SECRET = "gizli_anahtar_123" // TODO: bunu env'ye tasicam
 
 // register
